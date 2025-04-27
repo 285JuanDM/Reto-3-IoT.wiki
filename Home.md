@@ -17,7 +17,7 @@
 5. [Conclusiones, retos y trabajo futuro](./5.-Conclusiones,-retos-y-trabajo-futuro)
 6. [Referencias](./6.-Referencias)
 7. [Anexos](./7.-Anexos)
-8. [Demostración en video](./8.-Demostración-en-video)
+8. [Demostración en video](./Video)
 
 # 📋 Acta de Responsabilidad
 
